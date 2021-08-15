@@ -9,3 +9,5 @@ What will you gain from this document
 --- | --- | ---
 1 | How to install Cryptainer LE| Step by step instructions
 2 | How to add files from Windows PC | A thorough guide
+
+![Crytaine LE Software image](https://github.com/Minal4255/user-assistance-guide-Minal/blob/main/Cryptainer%20le%201.jpg)
