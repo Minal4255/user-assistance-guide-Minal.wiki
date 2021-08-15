@@ -11,3 +11,6 @@ Extremely easy to use, the encryption software offers users complete privacy and
 2 | How to add files from Windows PC | A thorough guide
 
 ![Crytaine LE Software image](https://github.com/Minal4255/user-assistance-guide-Minal/blob/main/Cryptainer%20le%201.jpg)
+
+
+[minal.s.ghorpade@gmail.com](mailtominal.s.ghorpade@gmail.com)
